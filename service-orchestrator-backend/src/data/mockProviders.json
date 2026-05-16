@@ -1,0 +1,38 @@
+[
+  {
+    "id": "prov_ac_001",
+    "name": "Ali AC Services",
+    "serviceType": "ac technician",
+    "location": { "latitude": 33.6673, "longitude": 73.0456 },
+    "address": "Street 5, G-13/1, Islamabad",
+    "rating": 4.7,
+    "completedJobs": 156,
+    "phone": "+92 300 1234567",
+    "specialization": ["Split AC", "Window AC", "Inverter AC"],
+    "priceRange": "PKR 1000-3000"
+  },
+  {
+    "id": "prov_plumb_001",
+    "name": "Quick Plumbing Solutions",
+    "serviceType": "plumber",
+    "location": { "latitude": 33.7182, "longitude": 73.0514 },
+    "address": "F-7 Markaz, Islamabad",
+    "rating": 4.5,
+    "completedJobs": 203,
+    "phone": "+92 301 7654321",
+    "specialization": ["Pipe Repair", "Bathroom Fixtures", "Water Heater"],
+    "priceRange": "PKR 800-2500"
+  },
+  {
+    "id": "prov_elec_001",
+    "name": "Spark Electricians",
+    "serviceType": "electrician",
+    "location": { "latitude": 33.6651, "longitude": 73.0790 },
+    "address": "I-8 Markaz, Islamabad",
+    "rating": 4.8,
+    "completedJobs": 187,
+    "phone": "+92 302 9876543",
+    "specialization": ["Wiring", "Circuit Breakers", "Fan Installation"],
+    "priceRange": "PKR 1200-4000"
+  }
+]
